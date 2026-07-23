@@ -35,7 +35,11 @@ class HospitalFollowUpApp extends StatelessWidget {
           foregroundColor: Colors.white,
           elevation: 0,
           centerTitle: true,
-          titleTextStyle: TextStyle(fontSize: 22, fontWeight: FontWeight.w700),
+          titleTextStyle: TextStyle(
+            fontSize: 22,
+            fontWeight: FontWeight.w700,
+            color: Colors.white, // Explicit white color
+          ),
         ),
         cardTheme: const CardThemeData(
           elevation: 4,
@@ -109,7 +113,14 @@ class _MainScreenState extends State<MainScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text(_currentIndex == 0 ? "New Follow-up" : "Dashboard"),
+        title: Text(
+          _currentIndex == 0 ? "New Follow-Up" : "Dashboard",
+          style: const TextStyle(
+            color: Colors.white,
+            fontSize: 22,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
         actions: [
           IconButton(
             icon: const Icon(Icons.logout_rounded),
